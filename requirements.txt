@@ -1,0 +1,8 @@
+# FLYNNCONCEIVABLE! - The Neural Network That Became a CPU
+# Core dependencies
+
+torch>=1.9.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
